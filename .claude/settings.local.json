@@ -1,0 +1,12 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(findstr:*)",
+      "Bash(npm run dev:*)",
+      "Bash(where:*)",
+      "Bash(npm install:*)",
+      "Bash(npm run build:*)",
+      "Bash(vercel:*)"
+    ]
+  }
+}
